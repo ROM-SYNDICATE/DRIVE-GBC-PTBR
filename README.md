@@ -1,4 +1,4 @@
-![Banner](./Img/driver-logo.png)
+![Banner](./img/driver-logo.png)
 
 **Tradução 1.0**
 
@@ -13,11 +13,11 @@
 ---
 
 ### Screenshots
-<img src="./Img/1.bmp" width="400"> <img src="./Img/2.bmp" width="400">
+<img src="./img/1.bmp" width="400"> <img src="./img/2.bmp" width="400">
 
-<img src="./Img/3.bmp" width="400"> <img src="./Img/4.bmp" width="400">
+<img src="./img/3.bmp" width="400"> <img src="./img/4.bmp" width="400">
 
-<img src="./Img/5.bmp" width="400"> <img src="./Img/6.bmp" width="400">
+<img src="./img/5.bmp" width="400"> <img src="./img/6.bmp" width="400">
 
 ---
 
@@ -69,6 +69,7 @@ em cada caso onde nesccessário.
 ---
 
 **"Pela preservação e acessibilidade dos jogos clássicos."**
+
 
 
 
