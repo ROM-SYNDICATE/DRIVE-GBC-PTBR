@@ -19,6 +19,8 @@
 
 <img src="./img/5.bmp" width="400"> <img src="./img/6.bmp" width="400">
 
+<img src="./img/7.bmp" width="400"> <img src="./img/8.bmp" width="400">
+
 ---
 
 **Versão da Tradução: 1.0**
@@ -69,6 +71,7 @@ em cada caso onde nesccessário.
 ---
 
 **"Pela preservação e acessibilidade dos jogos clássicos."**
+
 
 
 
